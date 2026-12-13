@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:smart_nav/smart_nav.dart';
+import 'package:smart_navel/smart_nav.dart';
 
 void main() {
   SmartNavigator make() => SmartNavigator(routes: {

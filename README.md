@@ -1,9 +1,9 @@
-# smart_nav
+# smart_navel
 
 ## Install
 ```yaml
 dependencies:
-  smart_nav:
+  smart_navel:
     path: ../smart_nav
 ```
 

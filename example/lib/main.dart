@@ -1,6 +1,6 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
-import 'package:smart_nav/smart_nav.dart';
+import 'package:smart_navel/smart_nav.dart';
 
 final SmartNavigator appNav = SmartNavigator(
   routes: {
