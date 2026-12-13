@@ -1,5 +1,5 @@
 # smart_navel
-assets/thumbnail.png
+![image alt](https://github.com/Harpreet-ui/smart_navel/blob/d739dd527736650bcd797d9114fe12773fc690da/GitHub%20thumbnail%401x.png)
 ## Install
 ```yaml
 dependencies:
