@@ -1,3 +1,4 @@
+![smart_navel: Flutter screen navigation](assets/thumbnail.png)
 # smart_navel
 
 ## Install
