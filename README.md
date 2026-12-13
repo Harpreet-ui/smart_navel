@@ -3,12 +3,13 @@
 ## Install
 ```yaml
 dependencies:
-  smart_navel:
-    path: ../smart_nav
+  smart_navel: ^0.1.0
 ```
 
 ## Use
 ```dart
+import 'package:smart_navel/smart_navel.dart';
+
 final appNav = SmartNavigator(routes: {
   '/': (_, __) => const HomeScreen(),
   '/details': (_, args) => DetailsScreen(id: args as int),

@@ -8,7 +8,7 @@
 import 'package:flutter_test/flutter_test.dart';
 
 import 'package:example/main.dart';
-import 'package:smart_navel/smart_nav.dart';
+import 'package:smart_navel/smart_navel.dart';
 
 void main() {
   testWidgets('example opens and navigates', (WidgetTester tester) async {

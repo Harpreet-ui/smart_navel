@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:smart_navel/smart_nav.dart';
+import 'package:smart_navel/smart_navel.dart';
 
 // Global: usable from services, blocs, interceptors (no BuildContext).
 final SmartNavigator appNav = SmartNavigator(routes: {

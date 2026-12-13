@@ -1,6 +1,9 @@
 name: smart_navel
 description: Easy Flutter screen navigation with duplicate-screen protection, nested bottom tabs and routing without BuildContext.
 version: 0.1.0
+homepage: https://github.com/Harpreet-ui/smart_navel
+repository: https://github.com/Harpreet-ui/smart_navel
+issue_tracker: https://github.com/Harpreet-ui/smart_navel/issues
 
 environment:
   sdk: ">=3.5.0 <4.0.0"
