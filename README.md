@@ -1,5 +1,5 @@
 # smart_navel
-![smart_navel: Flutter screen navigation](assets/thumbnail.png)
+assets/thumbnail.png
 ## Install
 ```yaml
 dependencies:
